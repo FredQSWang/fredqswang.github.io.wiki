@@ -4,4 +4,6 @@
 ### Welcome to the **NJBX-Plant.System** Wiki!
 [提出建议Propose](https://support.qq.com/product/387213)
 
+[学校主页School Homepage](http://www.njbx.com/)
+
 copyright©王泉森©郑煦翔
