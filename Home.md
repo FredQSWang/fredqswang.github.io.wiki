@@ -6,4 +6,4 @@
 
 [学校主页School Homepage](http://www.njbx.com/)
 
-copyright©2022王泉森©2022郑煦翔
+copyright©2022王泉森 ©2022郑煦翔
