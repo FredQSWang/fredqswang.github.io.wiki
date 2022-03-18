@@ -3,7 +3,7 @@
 ### 欢迎来到**南京市北京东路小学植物系统**！
 ### Welcome to the **NJBX-Plant.System**!
 
-![http://www.njbx.com/](https://user-images.githubusercontent.com/91039316/158946982-74f8c980-efa7-4fd9-9ac1-fe495792bc9b.png)
+[https://user-images.githubusercontent.com/91039316/158946982-74f8c980-efa7-4fd9-9ac1-fe495792bc9b.png](https://support.qq.com/product/387213)
 
 [提出建议Propose](https://support.qq.com/product/387213)
 
