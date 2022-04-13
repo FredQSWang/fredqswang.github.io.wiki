@@ -8,5 +8,6 @@
 [提出建议Propose](https://support.qq.com/product/387213) 
 [学校主页School Homepage](http://www.njbx.com/)
 ***
-王泉森,郑煦翔©2022. All Rights Reserved.
+王泉森and郑煦翔©2022. All Rights Reserved.
+copyright02022©王泉森 2022©郑煦翔
 
