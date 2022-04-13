@@ -9,5 +9,6 @@
 [学校主页School Homepage](http://www.njbx.com/)
 ***
 王泉森and郑煦翔©2022. All Rights Reserved.
-copyright02022©王泉森 2022©郑煦翔
+
+copyright 2022©王泉森 2022©郑煦翔
 
